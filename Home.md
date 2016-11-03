@@ -4,7 +4,7 @@ __The goal of the IPPR project is to map trends in allocation of [Petroleum Expl
 The project will develop a system that simplifies the process of turning oil and gas exploration data into usable formats and visualizations on the web. The data gathered will aid further research which will help the public better understand the trends and signs of corruption in the sector. We want to expose these information on a __publicly available website__.
 
 ### The Organisation
-The [__Namibia's Institute for Public Policy Research (IPPR)__](https://github.com/namibmap/IPPR/wiki/Glossary#ippr) is an organisation with a mission to deliver independent, analytical, and critical research into social, political and economic issues that affect development in Namibia.
+[The Institute for Public Policy Research (IPPR)__](http://www.ippr.org.na/) is an organisation with a mission to deliver independent, analytical, and critical research into social, political and economic issues that affect development in Namibia.
 
 --
 
