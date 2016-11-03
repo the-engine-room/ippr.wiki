@@ -8,8 +8,6 @@ As a researcher I want to :
 * See Transactions over time.
  * Licenses are bought and sold over a period of time. A researcher would like to identity any interesting or suspicious trends in how these PELs ([Petroleum exploration licenses](https://github.com/namibmap/IPPR/wiki/Glossary#pel)) are being bought and sold over time and the changes in the proportions of ownership.
 
-##Acceptance criteria. 
-Or how we're going to do it. Or links to relevant issues (create a new one if needed).
 
 ---
 
@@ -22,10 +20,6 @@ As an Investigative Journalist I want to :
  * The idea is to trace the interests of politically exposed persons (PEPs). This will probably include members of the ruling party, their relatives, and friends.
 * View a snapshot of the ownership and holders of all licenses
 * Look at the directors and management structures of companies involved
-
-
-##Acceptance criteria. 
-Or how we're going to do it. Or links to relevant issues (create a new one if needed).
 
 ---
 
