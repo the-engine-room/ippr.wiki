@@ -1,4 +1,4 @@
-### How to add code to the repo:
+### How to add code to the repository:
  
 We are working on __different branches__:
 * `master` contains the code that is delivered. We should only merge back to master when there is a new release once we have finalised a milestone. This is the code that would go in the server.
