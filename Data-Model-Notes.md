@@ -52,25 +52,6 @@
 
 11. Seek out beneficial owners. Shortlisted the companies with the most interesting companies (according the the Department of Mines). Problem: data not up to date so not really usable in terms of beneficial ownership. However, there was value in uncovering data on petroleum licenses and contracts.
 
-**Current Flow Handle**
-
-1 → 3: Complete
-
-4: Not initiated but accessible.
-
-5: Initiated but not complete.
-
-6: Initiated but not complete.
-
-7: Initiated but not "complete" (will always be ongoing).
-
-8: Initiated but not "complete" (will always be ongoing).
-
-9: Initiated but not complete.
-
-10: Not initiated (data not available yet).
-
-11: Initiated but inconclusive (requires new strategy).
 
 **Current data**
 
